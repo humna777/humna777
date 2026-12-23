@@ -11,10 +11,9 @@
 ![Education](https://img.shields.io/badge/BS_Electrical_Engineering-IIUI_Islamabad-8b5cf6?labelColor=a855f7&style=flat-square&logo=googlescholar&logoColor=white)
 ![Location](https://img.shields.io/badge/Location-Islamabad,_Pakistan-7c3aed?labelColor=a855f7&style=flat-square&logo=mapbox&logoColor=white)
 
-<br/>
 
-![Followers](https://img.shields.io/github/followers/humna777?labelColor=a855f7&color=7c3aed&style=flat-square&label=Followers)
-![Stars](https://img.shields.io/github/stars/humna777?labelColor=a855f7&color=7c3aed&style=flat-square&label=Stars)
+
+
 
 </div>
 
@@ -23,7 +22,7 @@
 ### 🔋 About Me
 
 ```
-I'm an Electrical Engineering graduate (BS, IIUI Islamabad — CGPA 3.90/4.00) with hands-on
+I'm an Electrical Engineering graduate (BS, IIUI Islamabad) with hands-on
 expertise in power electronics, analog circuit design, and Agentic AI-based control systems.
 
 My final year project fused two worlds I care about — power systems and intelligent
