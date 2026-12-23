@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,50:0ea5e9,100:3b82f6&height=220&section=header&text=Humna%20Imran&fontSize=55&fontColor=e0f2fe&animation=fadeIn&fontAlignY=38&desc=Electrical%20Engineer%20%7C%20Power%20Electronics%20%7C%20Agentic%20AI%20Systems&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0ea5e9,100:38bdf8&height=220&section=header&text=Humna%20Imran&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electrical%20Engineer%20%7C%20Power%20Electronics%20%7C%20Agentic%20AI%20Systems&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7dd3fc&center=true&vCenter=true&width=650&lines=Electrical+Engineering+Graduate;Power+Electronics+%7C+Circuit+Design;Agentic+AI-Enabled+Control+Systems;Building+Sustainable+Energy+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0ea5e9&center=true&vCenter=true&width=650&lines=Electrical+Engineering+Graduate;Power+Electronics+%7C+Circuit+Design;Agentic+AI-Enabled+Control+Systems;Building+Sustainable+Energy+Solutions" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -38,11 +38,14 @@ automation — into an Agentic AI-enabled wireless EV charging platform that dra
 both grid and solar sources, with AI agents autonomously handling source-switching,
 battery monitoring, and fault detection.
 
+Today I work as a Design & Estimation Engineer in switchgear, preparing panel designs,
+drawings, and cost estimates that turn customer requirements into buildable systems.
+
 I enjoy working where hardware meets intelligence: designing circuits, simulating power
 systems, and building control logic that makes systems make decisions on their own.
 ```
 
-**🔭 Open To:** Graduate roles in Power Electronics · Embedded Systems · Chip Design · AI-Integrated Hardware Systems
+**🔭 Open To:** Power Systems & Switchgear Design · Power Electronics · Embedded Systems · Chip Design · AI-Integrated Hardware Systems
 
 ---
 
@@ -69,6 +72,13 @@ systems, and building control logic that makes systems make decisions on their o
 ![DIALux Evo](https://img.shields.io/badge/DIALux_Evo-38bdf8?style=flat-square)
 ![Load Flow Analysis](https://img.shields.io/badge/Load_Flow_Analysis-0ea5e9?style=flat-square)
 ![PCB Design](https://img.shields.io/badge/PCB_Design-3b82f6?style=flat-square)
+
+**Electrical Design & Estimation**
+
+![AutoCAD Electrical](https://img.shields.io/badge/AutoCAD_Electrical-0ea5e9?style=flat-square&logo=autodesk&logoColor=white)
+![Switchgear Design](https://img.shields.io/badge/Switchgear_Design-38bdf8?style=flat-square)
+![Cost Estimation](https://img.shields.io/badge/Cost_Estimation_%26_BOM-3b82f6?style=flat-square)
+![Single Line Diagrams](https://img.shields.io/badge/Single_Line_Diagrams-0ea5e9?style=flat-square)
 
 **Embedded Systems**
 
@@ -196,6 +206,21 @@ Designed the full transmitter/receiver coil circuitry for resonant wireless powe
 
 ### 💼 Experience
 
+**Design & Estimation Engineer — Switchgear** · [Company Name]
+`[Start Month Year] – Present`
+
+Design and estimation of low/medium-voltage switchgear and electrical panels, turning customer requirements into buildable designs and accurate cost proposals.
+
+- Prepare switchgear panel designs, single-line diagrams, and general arrangement (GA) drawings using AutoCAD Electrical
+- Select and size breakers, busbars, and protection components based on load and fault-level requirements
+- Prepare bills of quantities (BOQ/BOM) and cost estimates for tenders and customer quotations
+- Review customer specifications and prepare technical compliance and clarification documents
+- Coordinate with production and procurement teams so designs and estimates match what can actually be built
+
+`AutoCAD Electrical` `Switchgear Design` `Cost Estimation` `BOQ / BOM` `Single Line Diagrams`
+
+---
+
 **Chip Design Intern** · NIE Pakistan
 `June 2025 – September 2025`
 
@@ -237,10 +262,10 @@ Designed the full transmitter/receiver coil circuitry for resonant wireless powe
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=humna777&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7dd3fc&icon_color=38bdf8&text_color=c9c9c9" width="48%"/>
-<img src="https://streak-stats.demolab.com?user=humna777&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=7dd3fc&currStreakLabel=7dd3fc" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=humna777&show_icons=true&hide_border=true&bg_color=f0f9ff&title_color=0284c7&icon_color=0ea5e9&text_color=334155" width="48%"/>
+<img src="https://streak-stats.demolab.com?user=humna777&hide_border=true&background=F0F9FF&ring=0EA5E9&fire=F97316&currStreakNum=0284C7&sideNums=0284C7&currStreakLabel=0EA5E9&sideLabels=0284C7&dates=64748B" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=humna777&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=c9c9c9" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=humna777&layout=compact&hide_border=true&bg_color=f0f9ff&title_color=0284c7&text_color=334155" width="48%"/>
 
 </div>
 
@@ -248,7 +273,7 @@ Designed the full transmitter/receiver coil circuitry for resonant wireless powe
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=humna777&theme=react-dark&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=ffffff&hide_border=true" width="100%"/>
+<img src="https://ghchart.rshah.org/0ea5e9/humna777" alt="humna777 contribution chart" width="100%"/>
 
 </div>
 
@@ -256,7 +281,7 @@ Designed the full transmitter/receiver coil circuitry for resonant wireless powe
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/humna777/humna777/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/humna777/humna777/output/snake.svg" width="100%"/>
 
 </div>
 
@@ -266,6 +291,7 @@ Designed the full transmitter/receiver coil circuitry for resonant wireless powe
 
 ```yaml
 Learning:
+  - Switchgear panel design & cost estimation (current role)
   - Advanced power electronics topologies
   - Deeper Agentic AI / autonomous control systems
   - Embedded systems for renewable energy applications
@@ -279,7 +305,7 @@ Exploring:
   - Sustainable energy & smart grid technologies
 
 Open To:
-  - Graduate Electrical Engineering roles
+  - Power Systems & Switchgear Design roles
   - Power Electronics & Embedded Systems positions
   - AI-Integrated Hardware Engineering opportunities
 ```
@@ -302,10 +328,6 @@ Open To:
 
 *"Power flows where intelligence directs it."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:0ea5e9,100:0b1f3a&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:0ea5e9,100:0284c7&height=120&section=footer" width="100%"/>
 
 </div>
-
-I changed one thing from the earlier version: the "Repository" row for your final year project now links to your EV-AGENT repo instead of saying "link coming soon".
-
-To
