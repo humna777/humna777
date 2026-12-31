@@ -8,12 +8,13 @@
 
 <br/>
 
-![Education](https://img.shields.io/badge/BS_Electrical_Engineering-IIUI_Islamabad-8b5cf6?labelColor=a855f7&style=flat-square&logo=googlescholar&logoColor=white)
+![Education](https://img.shields.io/badge/Education-BS_Electrical_Engineering-8b5cf6?labelColor=a855f7&style=flat-square&logo=googlescholar&logoColor=white)
 ![Location](https://img.shields.io/badge/Location-Islamabad,_Pakistan-7c3aed?labelColor=a855f7&style=flat-square&logo=mapbox&logoColor=white)
 
+<br/>
 
-
-
+![Followers](https://img.shields.io/github/followers/humna777?labelColor=a855f7&color=7c3aed&style=flat-square&label=Followers)
+![Stars](https://img.shields.io/github/stars/humna777?labelColor=a855f7&color=7c3aed&style=flat-square&label=Stars)
 
 </div>
 
@@ -21,21 +22,15 @@
 
 ### 🔋 About Me
 
-```
-I'm an Electrical Engineering graduate (BS, IIUI Islamabad) with hands-on
-expertise in power electronics, analog circuit design, and Agentic AI-based control systems.
+**Background:** Electrical Engineering graduate specializing in power electronics, EV and renewable energy systems, analog circuit design, and Agentic AI-based control.
 
-My final year project fused two worlds I care about — power systems and intelligent
-automation — into an Agentic AI-enabled wireless EV charging platform that draws from
-both grid and solar sources, with AI agents autonomously handling source-switching,
-battery monitoring, and fault detection.
+**Current Role:** Design & Estimation Engineer at Suntech Engineering Services, preparing BOQs and cost estimates for LV switchgear and control panels.
 
-Today I work as a Design & Estimation Engineer in LV switchgear, preparing panel designs,
-drawings, and cost estimates that turn customer requirements into buildable systems.
+**Flagship Project:** An Agentic AI-enabled wireless EV charging platform powered by both grid and solar sources, with autonomous agents handling source switching, battery monitoring, and fault detection.
 
-I enjoy working where hardware meets intelligence: designing circuits, simulating power
-systems, and building control logic that makes systems make decisions on their own.
-```
+**Also Worked On:** Telecom antenna design (MBB), machine learning models, and analog chip design in Cadence Virtuoso.
+
+**Focus:** Where hardware meets intelligence, from designing circuits and simulating power systems to building control logic that lets systems make decisions on their own.
 
 **🔭 Open To:** Estimation Engineering · LV Switchgear Design · Power Systems · Power Electronics · Embedded Systems · Chip Design · AI-Integrated Hardware Systems
 
@@ -58,6 +53,15 @@ systems, and building control logic that makes systems make decisions on their o
 ![KiCad](https://img.shields.io/badge/KiCad-8b5cf6?style=flat-square&logo=kicad&logoColor=white)
 ![Proteus](https://img.shields.io/badge/Proteus-8b5cf6?style=flat-square)
 ![ETAP](https://img.shields.io/badge/ETAP-7c3aed?style=flat-square)
+![Altium](https://img.shields.io/badge/Altium-a855f7?style=flat-square&logo=altiumdesigner&logoColor=white)
+
+**EV, Renewable Energy & Power Electronics**
+
+![Wireless Power Transfer](https://img.shields.io/badge/Wireless_Power_Transfer-a855f7?style=flat-square)
+![Grid-Solar Integration](https://img.shields.io/badge/Grid--Solar_Integration-8b5cf6?style=flat-square)
+![Load Management](https://img.shields.io/badge/Load_Management-7c3aed?style=flat-square)
+![Rectifier Design](https://img.shields.io/badge/Rectifier_Design-d946ef?style=flat-square)
+![AC-DC Conversion](https://img.shields.io/badge/AC--DC_Conversion-a855f7?style=flat-square)
 
 **Lighting & Power Systems**
 
@@ -72,6 +76,11 @@ systems, and building control logic that makes systems make decisions on their o
 ![Estimation Engineering](https://img.shields.io/badge/Estimation_Engineering-d946ef?style=flat-square)
 ![Cost Estimation](https://img.shields.io/badge/Cost_Estimation_%26_BOM-7c3aed?style=flat-square)
 ![Single Line Diagrams](https://img.shields.io/badge/Single_Line_Diagrams-8b5cf6?style=flat-square)
+
+**Documentation**
+
+![Microsoft Office](https://img.shields.io/badge/Word_%7C_Excel_%7C_PowerPoint-8b5cf6?style=flat-square)
+![Technical Report Writing](https://img.shields.io/badge/Technical_Report_Writing-7c3aed?style=flat-square)
 
 **Embedded Systems**
 
@@ -199,28 +208,44 @@ Designed the full transmitter/receiver coil circuitry for resonant wireless powe
 
 ### 💼 Experience
 
-**Design & Estimation Engineer — LV Switchgear** · [Company Name]
-`[Start Month Year] – Present`
+**Design & Estimation Engineer** · Suntech Engineering Services
+`November 2026 – Present` · Pakistan
 
-Design and estimation of low-voltage (LV) switchgear and electrical panels, turning customer requirements into buildable designs and accurate cost proposals.
+- Prepare BOQs and cost estimates for LV switchgear and control panels (PFI, ATS/AMF, MCC, ASD)
+- Select breakers, contactors, HRC fuses, and CTs from SLDs based on load current and fault level
+- Check panel ratings, enclosure, and cooling against client requirements
 
-- Prepare switchgear panel designs, single-line diagrams, and general arrangement (GA) drawings using AutoCAD Electrical
-- Select and size breakers, busbars, and protection components based on load and fault-level requirements
-- Prepare bills of quantities (BOQ/BOM) and cost estimates for tenders and customer quotations
-- Review customer specifications and prepare technical compliance and clarification documents
-- Coordinate with production and procurement teams so designs and estimates match what can actually be built
+`LV Switchgear` `BOQ` `Cost Estimation` `PFI` `ATS/AMF` `MCC` `ASD`
 
-`AutoCAD Electrical` `LV Switchgear Design` `Estimation Engineering` `Cost Estimation` `BOQ / BOM` `Single Line Diagrams`
+---
+
+**MBB Designer** · NETKOM Technologies
+`July 2026 – October 2026` · Islamabad, Pakistan
+
+- Adjusted the electrical and mechanical tilt of antennas on telecom sites to match the design
+- Documented each antenna design change and sent it to the engineers on site
+- Supported overseas projects by delivering design inputs to the field teams
+
+`Telecom Design` `MBB` `Antenna Tilt`
+
+---
+
+**Machine Learning Intern** · Auspify
+`4 weeks` · Remote
+
+- Wrote Python to train and test machine learning models on the assigned projects
+- Worked with datasets including Netflix recommendation data
+
+`Python` `Machine Learning`
 
 ---
 
 **Chip Design Intern** · NIE Pakistan
-`June 2025 – September 2025`
+`June 2025 – September 2025` · Islamabad, Pakistan
 
-- Designed and simulated analog circuits using Cadence Virtuoso
-- Performed schematic design and basic IC layout
-- Conducted DC and AC analysis of circuits
-- Gained hands-on experience across the full IC design workflow
+- Designed and simulated analog circuits in Cadence Virtuoso
+- Drew schematics and did basic IC layout
+- Ran DC and AC analysis on the circuits
 
 `Cadence Virtuoso` `Analog IC Design` `Circuit Simulation`
 
@@ -232,7 +257,7 @@ Design and estimation of low-voltage (LV) switchgear and electrical panels, turn
 
 | Recognition | Details |
 |---|---|
-| AI Competition Participation | Applied AI-based problem solving in a competitive setting |
+| AI Sprint Competition | Participant |
 | Chip Design Certification | Cadence Virtuoso — Analog IC Design |
 
 </div>
@@ -247,7 +272,7 @@ Design and estimation of low-voltage (LV) switchgear and electrical panels, turn
 
 **Competitions**
 
-![AI Competition](https://img.shields.io/badge/AI_Competition-Participant-7c3aed?labelColor=a855f7&style=for-the-badge)
+![AI Sprint Competition](https://img.shields.io/badge/AI_Sprint_Competition-Participant-7c3aed?labelColor=a855f7&style=for-the-badge)
 
 ---
 
